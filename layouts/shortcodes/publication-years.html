@@ -1,0 +1,10 @@
+{{- $headings := findRE `(?m)^#{1,6}[ \t]+[0-9]{4}[ \t]*\r?$` .Page.RawContent -}}
+{{- with $headings }}
+<nav class="publication-years" aria-label="Publications by year">
+  <span>Jump to year</span>
+  {{- range . }}
+    {{- $year := replaceRE `[^0-9]` "" . }}
+  <a href="#{{ $year }}">{{ $year }}</a>
+  {{- end }}
+</nav>
+{{- end }}
