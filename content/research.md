@@ -132,12 +132,4 @@ We also acknowledge the institutional and local support of **LCPQ**, **Universit
 <img src="{{< resource-url "img/NEXT.jpg" >}}" alt="NEXT" loading="lazy" width="130">
 </div>
 
-## Earlier projects and research
-
-### Multireference quasiparticles
-
-Supported by CNRS 80|Prime and NanoX, this project brought together multireference wave functions from quantum chemistry and quasiparticle descriptions from condensed-matter physics to address strong electron correlation. It forms part of the broader effort to connect these complementary descriptions of electronic structure.
-
-The habilitation and PhD memoirs, research summaries, and defence slides are available on the [Talks page]({{< relref "/talks" >}}#habilitation-and-phd-defences).
-
 {{< /research >}}
