@@ -1,7 +1,7 @@
 /* Research-page styles; retain the site's existing typography and navigation. */
 .research-page {
-  --research-accent: #00738c;
-  --research-rule: #d9e5e9;
+  --research-accent: var(--site-link);
+  --research-rule: var(--site-border);
 }
 .research-page > p:first-child {
   font-size: 1.15em;
@@ -15,12 +15,12 @@
   margin: 2rem 0;
   border: 1px solid var(--research-rule);
   border-radius: .35rem;
-  background: #f4f8fa;
+  background: var(--site-background);
   font-size: 1.6rem;
   line-height: 1.6;
 }
 .research-page .research-nav a {
-  color: #005e73;
+  color: var(--site-link);
 }
 .research-page h2 {
   margin-top: 3.5rem;
