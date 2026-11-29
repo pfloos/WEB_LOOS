@@ -49,8 +49,3 @@ title = "Pierre-Francois Loos' research webpage"
      url = "talks"
      weight = 5
 
- [[menu.main]]
-     name="Funding"
-     url = "funding"
-     weight = 6
-

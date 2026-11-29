@@ -1,49 +1,148 @@
 ---
 title: "Research"
+description: "Green's function methods, accurate excited states, and electron correlation: research, funded projects, open software, and reference data from the Loos group."
 draft: false
+aliases:
+  - /funding/
 ---
 
-# Research interest
+{{< research >}}
 
-I am currently a full-time CNRS senior researcher at the Universite Paul Sabatier (Toulouse, France).
-I am part of the [Laboratoire de Chimie et Physique Quantiques](http://www.lcpq.ups-tlse.fr/?lang=en) (UMR5626) within the [THEO group](http://www.lcpq.ups-tlse.fr/spip.php?rubrique33&lang=en).
+We develop electronic-structure methods to understand **electronic excitations and electron correlation in molecules**. Our research combines Green's function theory, coupled-cluster methods, and selected configuration interaction, with an emphasis on reliable predictions, physically transparent approximations, and openly available software and reference data.
 
-***
+Based in the [Laboratoire de Chimie et Physique Quantiques](https://www.lcpq.ups-tlse.fr/) (LCPQ, CNRS), Toulouse, we bring together ideas from quantum chemistry and many-body physics to connect methodological developments with molecular spectroscopy and photochemistry.
 
-## ERC Consolidator grant (No. 863481):
+<nav class="research-nav" aria-label="On this page">
+<a href="#research-themes">Research themes</a>
+<a href="#current-projects">Current projects</a>
+<a href="#pterosor">ERC PTEROSOR</a>
+<a href="#software-and-data">Software &amp; data</a>
+<a href="#support">Support</a>
+</nav>
 
-Processes related to electronically excited states are central in chemistry, physics, and biology, playing a key role in ubiquitous processes such as photochemistry, catalysis, and solar cell technology. However, defining an effective method that reliably provides accurate excited-state energies remains a major challenge in theoretical chemistry. In PTEROSOR, we aim at developing a totally novel approach to obtain excited-state energies and wave functions in molecular sys- tems thanks to the properties of non-Hermitian Hamiltonians. Our key idea is to perform an analytic continuation of conventional computational chemistry methods. Indeed, through the complex plane, ground and excited states can be naturally connected. In a non-Hermitian complex picture, the energy levels are sheets of a more complicated topological manifold called Riemann surface and they are smooth and continuous analytic continuation of one another. PTEROSOR's main goal is to develop a new theoretical approach allowing to connect, through the complex plane, electronic states. Instead of Hermitian Hamiltonians, we propose to use a more general class of Hamiltonians which have the property of being PT- symmetric, i.e., invariant with respect to combined parity reflection P and time reversal T. This weaker condition ensures a real energy spectrum in unbroken PT-symmetric regions. PT-symmetric Hamiltonians can be seen as analytic continuation of conventional Hermitian Hamiltonians. Using PT-symmetric quantum theory, an Hermitian Hamiltonian can be analytically continued into the complex plane, becoming non-Hermitian in the process and exposing the fundamental topology of eigenstates. Our gateway between ground and excited states are provided by exceptional points which lie at the boundary between broken and unbroken PT-symmetric regions.
+## Research themes
 
-{{< figure src="/img/ERC.jpg" >}}
+### Green's functions and electronic excitations
 
-*** 
+How does a molecule respond when an electron is added or removed, or when it absorbs light? Green's functions provide a common language for these processes, connecting molecular electronic structure to ionisation energies, electron affinities, optical excitations, and photoemission spectra.
 
-## Multireference quasiparticles for strong correlation
+We develop and assess the *GW* approximation and the Bethe–Salpeter equation (BSE), and explore approaches beyond these frameworks through vertex corrections, alternative scattering channels, and parquet and Faddeev methods. A central goal is to understand their connections with coupled-cluster theory and use those connections to construct better approximations. We also work on regularisation and self-consistency to make calculations more robust, and on analytic derivatives to extend these methods from vertical spectra to molecular structures and dynamics.
 
-This project proposes to tackle the problem of describing strong electron correlation by combining two different, yet complementary, approaches: a quantum chemistry description based on multireference wave functions and a condensed matter description based on quasiparticles, hence contemplating the concept of multireference quasiparticles
-This project has received financial support from the CNRS through the 80|Prime program, and is also supported through the EUR grant NanoX ANR-17-EURE-0009 in the framework of the ``Programme des Investissements d'Avenir''.
+**Selected reading:** [GW and extended coupled cluster]({{< resource-url "pub/159.pdf" >}}) · [Similarity renormalisation group regularisation]({{< resource-url "pub/124.pdf" >}}) · [Parquet theory for molecules]({{< resource-url "pub/156.pdf" >}}) · [Analytic GW gradients]({{< resource-url "pub/158.pdf" >}})
 
-{{< figure src="/img/NEXT.jpg" >}}
+### Accurate excited states and reference data
 
-*** 
+Reliable reference calculations are essential for understanding where an approximate method succeeds and where it fails. We combine selected configuration interaction and high-order coupled-cluster theory to approach the full configuration-interaction limit and establish accurate excitation energies and properties.
 
-## Habilitation
+Our benchmarks cover a broad range of electronic states, including valence, Rydberg, charge-transfer, and double excitations, as well as ionised states and satellite transitions. Beyond energies, we investigate properties such as dipole moments and oscillator strengths. The resulting reference data are distributed through **QUESTDB**, providing a common basis for assessing existing methods and guiding new developments.
 
-My HDR memoir describe succinctly several studies we have been doing on model two-electron systems.
-In particular, we introduced a novel class a quasi-exactly solvable systems, shedding new lights on the universality of correlation effects in two-electrons systems.
-Second, I present the work we performed on the mathematical properties of a new family of uniform electron gases as well as the development of a new class of density functionals based on this new paradigm.
-Third, new recurrence relations for three- and four-electron integrals as well as their fundamental integrals and upper bounds will are discussed.
-In particular, our strategy to bound rigorously and efficiently these many-electron integrals is presented.
+**Explore:** [QUESTDB](https://pfloos.github.io/QUESTDB/) · [Reference ionisation and satellite energies]({{< resource-url "pub/140.pdf" >}})
 
-* [Functionals, Integrals, Spheres & Cusps](/pub/HDR.pdf) defended on 25th Jan 2018.  
-* Slides of my HDR defense [A curvy view on electronic correlation](/pub/slides-hdr.pdf)
+### Electron correlation beyond standard approximations
 
-***
+Strong correlation and electronic resonances challenge the usual picture of independent electrons moving in an effective potential. We investigate how multireference wave functions, quasiparticles, and embedding approaches can be combined to retain both quantitative accuracy and a useful physical interpretation.
 
-## PhD
+Complementary work explores non-Hermitian electronic-structure theory: complex-valued Hamiltonians, exceptional points, and analytic continuation provide tools for understanding the connections between electronic states and the convergence of perturbation theory. Together, these directions address situations in which a single-reference or purely quasiparticle description becomes insufficient.
 
-In a nutshell, my PhD work deals with excited electronic states of macromolecules, such as proteins, enzymes and DNA fragments, as well as the development of QM/MM methods which combine quantum mechanics and molecular mechanics methods.
-Martin Karplus, Micheal Levitt and Arieh Warshel have been awarded the 2013 Nobel Prize in Chemistry for the seminal development of these methods.
+**Selected reading:** [Exceptional points and perturbation theory]({{< resource-url "pub/99.pdf" >}}) · [Our publications]({{< relref "/publications" >}})
 
-* [Develoment of a quantum chemistry method mixing several level of theory: applications to the study of electronic states in macromolecular systems](/pub/thesis.pdf) defended on 13th June 2008.  
-* [Slides of my PhD defense](/pub/slides-thesis.pdf)
+## Current projects
+
+### BSE-NAMD — Green's functions for photochemistry
+
+**NanoX · 2026 call · Coordinator: Pierre-François Loos, LCPQ**
+
+*Bethe–Salpeter Equation for Non-Adiabatic Molecular Dynamics*
+
+BSE-NAMD aims to bring Green's function methods to photochemistry by developing the derivatives needed to follow molecular motion after photoexcitation. Building on our work on analytic energy derivatives, we seek to develop and implement gradients, Hessians, and nonadiabatic couplings within the *GW*/BSE framework.
+
+These quantities open the way to excited-state geometry optimisation, vibrational frequencies, and the description of transitions between electronic states. The longer-term objective is to enable nonadiabatic molecular dynamics with methods that offer an attractive balance between accuracy and computational cost.
+
+**Related work:** [Analytic GW gradients]({{< resource-url "pub/158.pdf" >}})
+
+### GEIST — Understanding photoemission satellites
+
+**NanoX · 2025 call · LPT–LCPQ collaboration**
+
+*Ghost Embedding Improving Satellite Transitions*
+
+Satellite peaks in photoemission spectra reveal electron correlation beyond the simplest quasiparticle picture. GEIST investigates their description using **ghost Gutzwiller embedding**, which represents a correlated system through an auxiliary quasiparticle model in an enlarged space.
+
+The project combines accurate molecular reference spectra with the development of coupled-cluster solvers for the embedding problem. We aim to establish the strengths and limitations of the approach and improve its accuracy and applicability, connecting methods from molecular quantum chemistry with questions in correlated materials.
+
+**Coordinator:** Carlos Mejuto-Zaera (LPT). **LCPQ lead:** Pierre-François Loos.
+
+**Related work:** [Reference energies for valence ionisations and satellite transitions]({{< resource-url "pub/140.pdf" >}})
+
+### CARES — Chemically accurate excited states
+
+**ANR · 2025 call · CEISAM–LCPQ collaboration**
+
+*Chemically-AccuRate Excited States*
+
+CARES aims to provide consistent, chemically accurate reference energies and properties for electronically excited states, and to make them freely accessible. The project combines the development of selected configuration-interaction algorithms with the extension of reference datasets to new molecules, states, and properties.
+
+In Toulouse, our contribution focuses on selected-CI developments and reference calculations, in collaboration with Anthony Scemama and Martial Boggio-Pasqua. Together with the Nantes team, we will use these data to assess a broad range of electronic-structure methods and develop accessible interfaces for exploring and downloading the results.
+
+**Coordinator:** Denis Jacquemin (CEISAM, Nantes). **LCPQ lead:** Pierre-François Loos.
+
+**Explore:** [QUESTDB](https://pfloos.github.io/QUESTDB/) · [Quantum Package](https://quantum-package.github.io/qp2/)
+
+## ERC PTEROSOR {#pterosor}
+
+**Completed · ERC Consolidator Grant No. 863481 · June 2020–November 2025**
+
+*PT-symmetric electronic structure theory*
+
+PTEROSOR explored the use of non-Hermitian Hamiltonians and analytic continuation to understand and connect ground and excited electronic states. Its central idea was to move beyond a strictly real-parameter description and examine how electronic states meet at exceptional points in the complex plane.
+
+This research helped clarify the role of exceptional points in electronic-structure theory and the convergence of perturbation expansions. During the grant, our programme also developed robust Green's function approaches and new connections between many-body perturbation theory and coupled-cluster methods. These directions continue in the group's current work.
+
+**Representative work:**
+
+- [Perturbation theory in the complex plane: exceptional points and where to find them]({{< resource-url "pub/99.pdf" >}})
+- [Unphysical discontinuities, intruder states and regularisation in GW methods]({{< resource-url "pub/112.pdf" >}})
+- [A similarity renormalisation group approach to Green's function methods]({{< resource-url "pub/124.pdf" >}})
+
+[Official project record](https://cordis.europa.eu/project/id/863481) · [All publications]({{< relref "/publications" >}})
+
+## Software and data
+
+We make our methods and reference calculations available through open software and datasets.
+
+- **[QuAcK](https://pfloos.github.io/QuAcK/)** — a platform for developing and testing electronic-structure methods, including Green's function and excited-state approaches. [Source code](https://github.com/pfloos/QuAcK).
+- **[Quantum Package](https://quantum-package.github.io/qp2/)** — an open-source quantum-chemistry package for selected configuration interaction and highly accurate reference calculations. [Source code](https://github.com/QuantumPackage/qp2).
+- **[QUESTDB](https://pfloos.github.io/QUESTDB/)** — reference electronic excitation and ionisation data, with tools for exploration, comparison, and download. [Data repository](https://github.com/pfloos/QUESTDB).
+
+## Funding and support {#support}
+
+Our research has received support from the **European Research Council**, **CNRS**, **ANR**, and **NanoX**. The current funded projects are described above.
+
+PTEROSOR received funding from the European Research Council under the European Union's Horizon 2020 research and innovation programme (grant agreement No. **863481**). Our work on multireference quasiparticles received support from the CNRS **80|Prime** programme and from NanoX through grant **ANR-17-EURE-0009**, within the *Programme des Investissements d'Avenir*.
+
+We also acknowledge the institutional and local support of **LCPQ**, **Université Paul Sabatier**, **FERMI**, and **NEXT**, and the computing resources provided by **CALMIP**.
+
+<div class="research-support" aria-label="Funding bodies and institutional support">
+<img src="{{< resource-url "img/ERC.jpg" >}}" alt="European Research Council" loading="lazy" width="140">
+<img src="{{< resource-url "img/CNRS.png" >}}" alt="CNRS" loading="lazy" width="100">
+<img src="{{< resource-url "img/NanoX.jpg" >}}" alt="NanoX" loading="lazy" width="140">
+<img src="{{< resource-url "img/LCPQ.png" >}}" alt="LCPQ" loading="lazy" width="150">
+<img src="{{< resource-url "img/UPS.png" >}}" alt="Université Paul Sabatier" loading="lazy" width="150">
+<img src="{{< resource-url "img/FERMI.png" >}}" alt="FERMI" loading="lazy" width="130">
+<img src="{{< resource-url "img/NEXT.jpg" >}}" alt="NEXT" loading="lazy" width="130">
+</div>
+
+## Earlier projects and research
+
+### Multireference quasiparticles
+
+Supported by CNRS 80|Prime and NanoX, this project brought together multireference wave functions from quantum chemistry and quasiparticle descriptions from condensed-matter physics to address strong electron correlation. It forms part of the broader effort to connect these complementary descriptions of electronic structure.
+
+### Habilitation and PhD
+
+Earlier work includes exactly and quasi-exactly solvable two-electron models, uniform electron gases and density functionals, many-electron integrals, and QM/MM approaches to excited states in macromolecules.
+
+- **Habilitation**, defended on 25 January 2018: [Functionals, Integrals, Spheres & Cusps]({{< resource-url "pub/HDR.pdf" >}}) · [Defence slides]({{< resource-url "pub/slides-hdr.pdf" >}})
+- **PhD**, defended on 13 June 2008: [Multilevel quantum-chemistry methods for electronic states in macromolecular systems]({{< resource-url "pub/thesis.pdf" >}}) · [Defence slides]({{< resource-url "pub/slides-thesis.pdf" >}})
+
+{{< /research >}}
