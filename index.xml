@@ -6,13 +6,14 @@
     <description>Recent content in Home on Pierre-Francois Loos&#39; research webpage</description>
     <generator>Hugo 0.125.0</generator>
     <language>en-us</language>
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pfloos.github.io/WEB_LOOS/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>People</title>
       <link>https://pfloos.github.io/WEB_LOOS/people/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://pfloos.github.io/WEB_LOOS/people/</guid>
-      <description>Group Members Pierre-Francois Loos (group leader, CV) Follow @TitouLoos&#xA;Directeur de recherche (HDR)&#xA;Laboratoire de Chimie et Physique Quantiques&#xA;Université de Toulouse, CNRS, UPS, France&#xA;Researcher ID: A-1103-2010&#xA;ORCID: 0000-0003-0598-7425&#xA;Telephone: +33 5 6155 7339&#xA;E-mail: loos@irsamc.ups-tlse.fr&#xA;Marios-Petros Kitsaras (Postdoc) Mauricio Rodríguez-Mayorga (Postdoc, NanoX) Loris Burth (PhD student) Lilian Cabirol (PhD student) Lasse Niehues (Master student, ERASMUS)&#xA;Collaborators Johannes Tolle&#xA;Junior Research Group Leader (University of Hamburg, Hamburg, Germany)&#xA;Carlos Mejuto-Zaera</description>
+      <description>Group Members Pierre-François Loos (group leader, CV) Follow @TitouLoos&#xA;Directeur de recherche (HDR)&#xA;Laboratoire de Chimie et Physique Quantiques (UMR 5626)&#xA;CNRS, Toulouse, France&#xA;Researcher ID: A-1103-2010&#xA;ORCID: 0000-0003-0598-7425&#xA;Telephone: +33 5 6155 7339&#xA;E-mail: loos@irsamc.ups-tlse.fr&#xA;Marios-Petros Kitsaras (Postdoc) Mauricio Rodríguez-Mayorga (Postdoc, NanoX) Loris Burth (PhD student) Lilian Cabirol (PhD student) Lasse Niehues (Master student, ERASMUS)&#xA;Collaborators Johannes Tölle&#xA;Junior Research Group Leader (University of Hamburg, Hamburg, Germany)&#xA;Carlos Mejuto-Zaera</description>
     </item>
     <item>
       <title>Publications</title>
@@ -27,6 +28,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://pfloos.github.io/WEB_LOOS/research/</guid>
       <description>We develop electronic-structure methods to understand electronic excitations and electron correlation in molecules. Our research combines Green&amp;rsquo;s function theory, coupled-cluster methods, and selected configuration interaction, with an emphasis on reliable predictions, physically transparent approximations, and openly available software and reference data.&#xA;Based in the Laboratoire de Chimie et Physique Quantiques (LCPQ, CNRS), Toulouse, we bring together ideas from quantum chemistry and many-body physics to connect methodological developments with molecular spectroscopy and photochemistry.</description>
+    </item>
+    <item>
+      <title>Software &amp; Data</title>
+      <link>https://pfloos.github.io/WEB_LOOS/software/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://pfloos.github.io/WEB_LOOS/software/</guid>
+      <description>We develop and contribute to open software and reference datasets for molecular electronic structure. These resources support new methods, reproducible calculations, and systematic benchmarks.&#xA;QuAcK Developing and testing electronic-structure methods&#xA;QuAcK is an open-source platform for exploring quantum-chemistry methods, with a particular emphasis on Green&amp;rsquo;s function theory, charged and neutral excitations, and electron correlation. Its website provides an overview of the available methods, installation and usage documentation, and calculation examples.</description>
     </item>
     <item>
       <title>Talks</title>

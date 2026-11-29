@@ -2,15 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://pfloos.github.io/WEB_LOOS/categories/</loc>
-  </url><url>
     <loc>https://pfloos.github.io/WEB_LOOS/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://pfloos.github.io/WEB_LOOS/categories/</loc>
   </url><url>
     <loc>https://pfloos.github.io/WEB_LOOS/people/</loc>
   </url><url>
     <loc>https://pfloos.github.io/WEB_LOOS/publications/</loc>
   </url><url>
     <loc>https://pfloos.github.io/WEB_LOOS/research/</loc>
+  </url><url>
+    <loc>https://pfloos.github.io/WEB_LOOS/software/</loc>
   </url><url>
     <loc>https://pfloos.github.io/WEB_LOOS/tags/</loc>
   </url><url>
