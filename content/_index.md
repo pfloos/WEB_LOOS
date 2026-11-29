@@ -15,6 +15,8 @@ The group's interest lies at the interface between Physics and Chemistry, and ma
 # NEWS
 
 * **Dec 2026:** Mauricio Rodríguez-Mayorga has secured a Ramón y Cajal fellowship and will join the University of Oviedo in 2027! Felicidades Mau!
+* **Nov 2026:** The new [QuAcK website](https://pfloos.github.io/QuAcK/) is online! Explore the methods, documentation, and examples for our open-source electronic-structure software.
+* **Nov 2026:** Discover the new [QUESTDB website](https://pfloos.github.io/QUESTDB/)! Browse reference excitation and ionisation energies, compare electronic-structure methods, and download benchmark data and molecular geometries.
 * **Oct 2026:** Lilian Cabirol has joined the group as a PhD student. Welcome Lilian!
 * **Sep 2026:** Lasse Niehues (KIT) is visiting our group until the end of 2026. Welcome Lasse!
 * **Oct 2025:** Loris Burth has joined the group as a PhD student. Welcome Loris!
