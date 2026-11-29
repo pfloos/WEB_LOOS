@@ -10,7 +10,7 @@
 .software-content h2 {
   margin-top: 2em;
   padding-bottom: .35em;
-  border-bottom: 1px solid #94a8ae;
+  border-bottom: 1px solid var(--site-border);
   scroll-margin-top: 100px;
 }
 .home-content p,
@@ -27,9 +27,9 @@
 .site-link-card {
   display: block;
   padding: 1em;
-  border: 1px solid #94a8ae;
+  border: 1px solid var(--site-border);
   border-radius: 6px;
-  background: rgba(127, 127, 127, .05);
+  background: var(--site-background);
   text-decoration: none;
 }
 .site-link-card strong {
@@ -50,11 +50,11 @@
 }
 .site-link-card:focus-visible,
 .news-archive summary:focus-visible {
-  outline: 3px solid #00738c;
+  outline: 3px solid var(--site-link);
   outline-offset: 4px;
 }
 .news-archive {
-  border: 1px solid #94a8ae;
+  border: 1px solid var(--site-border);
   border-radius: 6px;
   padding: .8em 1em;
   margin: 1.5em 0 2em;
@@ -87,7 +87,7 @@
   gap: .4em;
   padding: .8em;
   margin: 0 0 2em;
-  border: 1px solid #94a8ae;
+  border: 1px solid var(--site-border);
   border-radius: 6px;
 }
 .publication-years > span {
@@ -103,7 +103,7 @@
   min-width: 3.4em;
   min-height: 2.5em;
   padding: .3em .5em;
-  border: 1px solid #94a8ae;
+  border: 1px solid var(--site-border);
   border-radius: 4px;
   font-size: .85em;
   text-decoration: none;
@@ -114,9 +114,91 @@
   text-decoration: underline;
 }
 .publication-years a:focus-visible {
-  outline: 3px solid #00738c;
+  outline: 3px solid var(--site-link);
   outline-offset: 3px;
 }
 .publication-years ~ h3 {
   scroll-margin-top: 110px;
+}
+
+/* Shared black-and-blue palette for every page and navigation panel. */
+:root {
+  color-scheme: dark;
+  --site-background: #000;
+  --site-text: #eee;
+  --site-muted: #b7bec7;
+  --site-link: #36adff;
+  --site-link-hover: #8ad0ff;
+  --site-border: #3d4b59;
+}
+body,
+.well {
+  background-color: var(--site-background);
+  color: var(--site-text);
+}
+body a,
+body a:visited,
+footer a {
+  color: var(--site-link);
+}
+body a:hover,
+body a:focus-visible,
+footer a:hover {
+  color: var(--site-link-hover);
+}
+.navbar-custom,
+footer,
+.site-link-card,
+.publication-years,
+.publication-years a,
+.news-archive {
+  background-color: var(--site-background);
+  border-color: var(--site-border);
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav li a,
+.navbar-custom .nav li a:visited {
+  color: var(--site-link);
+}
+.navbar-custom .navbar-brand:hover,
+.navbar-custom .navbar-brand:focus,
+.navbar-custom .nav li a:hover,
+.navbar-custom .nav li a:focus {
+  color: var(--site-link-hover);
+}
+.navbar-custom .nav li a:hover,
+.navbar-custom .nav li a:focus,
+.navbar-custom .nav .open > a,
+.navbar-custom .nav .navlinks-container:hover,
+.navbar-custom .nav .navlinks-container.show-children,
+.navbar-custom .nav .navlinks-container .navlinks-children a {
+  background-color: #07131f;
+}
+.navbar-custom .navbar-toggle,
+.navbar-custom .navbar-collapse,
+.well,
+hr {
+  border-color: var(--site-border);
+}
+.navbar-custom .navbar-toggle .icon-bar {
+  background-color: var(--site-link);
+}
+.text-muted,
+footer .text-muted {
+  color: var(--site-muted);
+}
+pre,
+code,
+kbd {
+  background-color: #0a0a0a;
+  color: var(--site-text);
+  border-color: var(--site-border);
+}
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #0a0a0a;
+}
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tbody > tr > td {
+  border-color: var(--site-border);
 }
