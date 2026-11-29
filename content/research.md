@@ -138,11 +138,6 @@ We also acknowledge the institutional and local support of **LCPQ**, **Universit
 
 Supported by CNRS 80|Prime and NanoX, this project brought together multireference wave functions from quantum chemistry and quasiparticle descriptions from condensed-matter physics to address strong electron correlation. It forms part of the broader effort to connect these complementary descriptions of electronic structure.
 
-### Habilitation and PhD
-
-Earlier work includes exactly and quasi-exactly solvable two-electron models, uniform electron gases and density functionals, many-electron integrals, and QM/MM approaches to excited states in macromolecules.
-
-- **Habilitation**, defended on 25 January 2018: [Functionals, Integrals, Spheres & Cusps]({{< resource-url "pub/HDR.pdf" >}}) · [Defence slides]({{< resource-url "pub/slides-hdr.pdf" >}})
-- **PhD**, defended on 13 June 2008: [Multilevel quantum-chemistry methods for electronic states in macromolecular systems]({{< resource-url "pub/thesis.pdf" >}}) · [Defence slides]({{< resource-url "pub/slides-thesis.pdf" >}})
+The habilitation and PhD memoirs, research summaries, and defence slides are available on the [Talks page]({{< relref "/talks" >}}#habilitation-and-phd-defences).
 
 {{< /research >}}

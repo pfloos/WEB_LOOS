@@ -3,6 +3,32 @@ title: "Talks"
 draft: false
 ---
 
+[Defences](#habilitation-and-phd-defences) · [Oral communications](#oral-communications) · [Posters](#posters)
+
+# Habilitation and PhD defences
+
+## Habilitation
+
+My HDR memoir presents several studies of model two-electron systems. In particular, it introduces a class of quasi-exactly solvable systems that shed light on the universality of electron-correlation effects. It also examines the mathematical properties of a family of uniform electron gases and the development of density functionals based on these models.
+
+The memoir further discusses recurrence relations for three- and four-electron integrals, their fundamental integrals and upper bounds, and strategies for bounding these many-electron integrals rigorously and efficiently.
+
+**Defended on 25 January 2018.**
+
+- [Functionals, Integrals, Spheres & Cusps — HDR memoir]({{< resource-url "pub/HDR.pdf" >}})
+- [A curvy view on electronic correlation — defence slides]({{< resource-url "pub/slides-hdr.pdf" >}})
+
+## PhD
+
+My PhD work focused on excited electronic states of macromolecules, including proteins, enzymes, and DNA fragments. It also involved the development of QM/MM approaches, which combine quantum-mechanical and molecular-mechanical descriptions to study electronic states in large molecular environments.
+
+**Defended on 13 June 2008.**
+
+- [Development of a quantum chemistry method mixing several levels of theory: applications to the study of electronic states in macromolecular systems — PhD thesis]({{< resource-url "pub/thesis.pdf" >}})
+- [PhD defence slides]({{< resource-url "pub/slides-thesis.pdf" >}})
+
+***
+
 # Oral communications
 
 * <a href="/talks/o80.pdf">80. Falling into the Black Hole of Vertex Corrections,</a><br>
