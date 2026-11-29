@@ -1,0 +1,81 @@
+/* Small additions to the existing Beautiful Hugo theme. */
+.home-content > h2:first-child {
+  margin-top: 0;
+}
+.home-content > h2:first-child + p {
+  font-size: 1.1em;
+  line-height: 1.7;
+}
+.home-content h2,
+.software-content h2 {
+  margin-top: 2em;
+  padding-bottom: .35em;
+  border-bottom: 1px solid #94a8ae;
+  scroll-margin-top: 100px;
+}
+.home-content p,
+.home-content li,
+.software-content p {
+  line-height: 1.7;
+}
+.site-link-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1em;
+  margin: 1.8em 0;
+}
+.site-link-card {
+  display: block;
+  padding: 1em;
+  border: 1px solid #94a8ae;
+  border-radius: 6px;
+  background: rgba(127, 127, 127, .05);
+  text-decoration: none;
+}
+.site-link-card strong {
+  display: block;
+  margin-bottom: .5em;
+  font-size: 1.1em;
+}
+.site-link-card span {
+  display: block;
+  font-size: .85em;
+  line-height: 1.6;
+  color: inherit;
+}
+.site-link-card:hover,
+.site-link-card:focus-visible {
+  border-color: currentColor;
+  text-decoration: none;
+}
+.site-link-card:focus-visible,
+.news-archive summary:focus-visible {
+  outline: 3px solid #00738c;
+  outline-offset: 4px;
+}
+.news-archive {
+  border: 1px solid #94a8ae;
+  border-radius: 6px;
+  padding: .8em 1em;
+  margin: 1.5em 0 2em;
+}
+.news-archive summary {
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.news-archive-content h3 {
+  margin-top: 1.5em;
+}
+@media (min-width: 768px) {
+  .navbar-custom .nav li a {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .site-link-grid {
+    grid-template-columns: 1fr;
+    gap: .75em;
+  }
+}

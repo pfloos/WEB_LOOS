@@ -11,7 +11,7 @@ title = "Pierre-Francois Loos' research webpage"
 #  subtitle = ""
 [[Params.bigimg]]
   src = "img/group.jpg"
-  desc = "PTEROSOR group picture (Oct 2024)"
+  desc = "Group photograph (October 2024)"
 
 [markup]
   [markup.goldmark]
@@ -42,10 +42,15 @@ title = "Pierre-Francois Loos' research webpage"
 [[menu.main]]
     name = "Publications"
     url = "publications"
-    weight = 4
+    weight = 5
 
  [[menu.main]]
      name="Talks"
      url = "talks"
-     weight = 5
+     weight = 6
 
+
+[[menu.main]]
+    name = "Software & Data"
+    url = "software"
+    weight = 4

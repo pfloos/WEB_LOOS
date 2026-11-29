@@ -108,7 +108,7 @@ This research helped clarify the role of exceptional points in electronic-struct
 
 ## Software and data
 
-We make our methods and reference calculations available through open software and datasets.
+We make our methods and reference calculations available through open software and datasets. Visit [Software & Data]({{< relref "/software" >}}) for documentation, source code, and citation information.
 
 - **[QuAcK](https://pfloos.github.io/QuAcK/)** — a platform for developing and testing electronic-structure methods, including Green's function and excited-state approaches. [Source code](https://github.com/pfloos/QuAcK).
 - **[Quantum Package](https://quantum-package.github.io/qp2/)** — an open-source quantum-chemistry package for selected configuration interaction and highly accurate reference calculations. [Source code](https://github.com/QuantumPackage/qp2).

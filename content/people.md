@@ -12,15 +12,15 @@ img.photo {
 }
 </style>
 
-* Pierre-Francois Loos (group leader, [CV](/pub/cv_Loos.pdf))  
+* Pierre-François Loos (group leader, [CV](/pub/cv_Loos.pdf))  
 
 <a href="https://twitter.com/TitouLoos?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-lang="en" data-show-count="false">Follow @TitouLoos</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <img class="photo" src="/img/PFLoos.png" alt="Titou" />
 
 Directeur de recherche (HDR)  
-[Laboratoire de Chimie et Physique Quantiques](http://www.lcpq.ups-tlse.fr)  
-Université de Toulouse, CNRS, UPS, France  
+[Laboratoire de Chimie et Physique Quantiques](https://www.lcpq.ups-tlse.fr/) (UMR 5626)  
+CNRS, Toulouse, France  
 Researcher ID: [A-1103-2010](http://www.researcherid.com/rid/A-1103-2010)  
 ORCID: [0000-0003-0598-7425](https://orcid.org/0000-0003-0598-7425)  
 Telephone: +33 5 6155 7339   
@@ -36,7 +36,7 @@ E-mail: loos@irsamc.ups-tlse.fr
 <img class="photo" src="/img/LBurth.jpg" alt="Loris" />
 
 * Lilian Cabirol (PhD student)
-<img class="photo" src="/img/LCabirol.jpg" alt="Loris" />
+<img class="photo" src="/img/LCabirol.jpg" alt="Lilian Cabirol" />
 
 * Lasse Niehues (Master student, ERASMUS)
 
@@ -44,7 +44,7 @@ E-mail: loos@irsamc.ups-tlse.fr
 
 # Collaborators
 
-* [Johannes Tolle](https://buralin.github.io/johanneswebsite)  
+* [Johannes Tölle](https://buralin.github.io/johanneswebsite)  
 Junior Research Group Leader (University of Hamburg, Hamburg, Germany)
 
 * [Carlos Mejuto-Zaera](https://lpt.univ-tlse3.fr/en/fiche-annuaire/mejuto-zaera-carlos-3)  
