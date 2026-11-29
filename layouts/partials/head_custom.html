@@ -1,1 +1,10 @@
-<link rel="stylesheet" href="{{ "css/site-updates.css" | relURL }}">
+<style id="site-updates">
+{{ readFile "static/css/site-updates.css" | safeCSS }}
+</style>
+{{ with .File }}
+  {{ if eq .BaseFileName "research" }}
+<style id="research-styles">
+{{ readFile "static/css/research.css" | safeCSS }}
+</style>
+  {{ end }}
+{{ end }}
