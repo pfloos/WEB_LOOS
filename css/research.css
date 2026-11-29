@@ -1,0 +1,65 @@
+/* Research-page styles; retain the site's existing typography and navigation. */
+.research-page {
+  --research-accent: #00738c;
+  --research-rule: #d9e5e9;
+}
+.research-page > p:first-child {
+  font-size: 1.15em;
+  line-height: 1.65;
+}
+.research-page .research-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  padding: 1rem 1.2rem;
+  margin: 2rem 0;
+  border: 1px solid var(--research-rule);
+  border-radius: .35rem;
+  background: #f4f8fa;
+  font-size: 1.6rem;
+  line-height: 1.6;
+}
+.research-page .research-nav a {
+  color: #005e73;
+}
+.research-page h2 {
+  margin-top: 3.5rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--research-rule);
+  scroll-margin-top: 9rem;
+}
+.research-page h3 {
+  margin-top: 2.5rem;
+  padding-left: 1rem;
+  border-left: 4px solid var(--research-accent);
+  line-height: 1.35;
+}
+.research-page p,
+.research-page li {
+  line-height: 1.75;
+}
+.research-page a:focus-visible {
+  outline: 3px solid var(--research-accent);
+  outline-offset: 3px;
+}
+.research-page .research-support {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.research-page .research-support img {
+  height: auto;
+  max-height: 85px;
+  max-width: 150px;
+  object-fit: contain;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .research-page .research-nav { gap: .75rem 1rem; }
+  .research-page h2 { margin-top: 2.5rem; }
+  .research-page .research-support { gap: 1.5rem; }
+  .research-page .research-support img { max-width: 110px; max-height: 65px; }
+}
