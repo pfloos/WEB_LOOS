@@ -5,6 +5,13 @@ draft: false
 
 <!--
 
+* <a href="">170. Real Gaussian-type orbitals from complex-conjugate exponent pairs: a continuum-capable basis for standard quantum chemistry,<br></a>
+A. Ammar, K. Sebouai, A. Scemama, F. Kossoski, P.-F. Loos, E. Giner, E. Luppi, S. L. E. Nana, A. Leclerc, L. U. Ancarani, and M. Caffarel,<br>
+<I>J. Chem. Phys. </I><B></B> (submitted). <br><br>
+
+* <a href="">169. A complex-frequency formulation of quasiparticle self-consistent $GW$ with similarity renormalization group regularization,<br></a>
+M. Rodriguez-Mayorga and P.-F. Loos,<br>
+<I>J. Chem. Theory Comput. </I><B></B> (submitted). <br><br>
 
 -->
 
