@@ -30,7 +30,7 @@ A. Perera and P.-F. Loos,<br>
 
 * <a href="https://arxiv.org/pdf/2610.36154">166. RPAx instabilities from ground- and excited-state references,<br></a>
 L. Burth, M.-P. Kitsaras, and P.-F. Loos,<br>
-<I>J. Chem. Phys. </I><B></B> (submitted). <br><br>
+<I>J. Chem. Phys. </I><B></B> (in press). <br><br>
 
 * <a href="https://arxiv.org/pdf/2611.03680">165. Many electrons, one determinant: Hartree-Fock theory, basis sets, and molecular integrals,<br></a>
 P.-F. Loos,<br>
