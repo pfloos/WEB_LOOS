@@ -36,9 +36,9 @@ L. Burth, M.-P. Kitsaras, and P.-F. Loos,<br>
 P.-F. Loos,<br>
 <I>arXiv</I><B></B>, 2611.03680 [physics.chem-ph] (2026). <br><br>
 
-* <a href="https://arxiv.org/pdf/2610.03357">164. Bogoliubov self-consistent $GW$ and second-order Green's function methods for attractive fermionic interactions,<br></a>
+* <a href="/pub/164.pdf">164. Bogoliubov self-consistent $GW$ and second-order Green's function methods for attractive fermionic interactions,<br></a>
 M. Rodriguez-Mayorga, J. Tölle, and P.-F. Loos,<br>
-<I>J. Chem. Phys. </I><B></B> (in press). <br><br>
+<I>J. Chem. Phys. </I><B>165</B>, 234110 (2026). <br><br>
 
 * <a href="/pub/163.pdf">163. Transcorrelated random-phase approximation,<br></a>
 A. Ammar, E. Monino, A. Scemama, E. Giner, and P.-F. Loos,<br>
